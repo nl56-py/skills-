@@ -7,9 +7,9 @@ Universal Agent Skills repository.
 ### `project-delivery-report`
 Step-by-step workflow and Python DOCX generator to scan any software repository, author 7 structured module-wise Markdown handover specifications, and compile an official Nexaform Technologies styled `.docx` Project Delivery Report.
 
-- `SKILL.md` — 4-step structured workflow & verification checklist
+- `SKILL.md` — 4-step structured workflow, company letterhead & design system spec, and verification gates
 - `scripts/build_report.py` — Parameterized Python `python-docx` report compiler
-- `templates/nexaform_template.docx` — Official Nexaform cover page, headers/footers & sign-off template
+- `templates/nexaform_template.docx` — Official Nexaform Technologies letterhead, cover page (logo, wave graphics, Chairman signature, contact icons), headers/footers & sign-off template
 
 #### Quick Usage
 ```bash

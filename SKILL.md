@@ -68,11 +68,18 @@ python "<SKILL_DIR>/scripts/build_report.py" \
   --domain "www.example.com"
 ```
 
-### What `build_report.py` Enforces Automatically
-- **Cover Page Preservation:** Keeps Section 0's Nexaform logo, wave graphics, contact icons, and Chairman signature intact while updating project title and client details in-place.
-- **Running Header & Footer:** Updates Section 1's header (`Nexaform Technologies | Project Deliverable Report — <Client>`) and footer (`Confidential & Institutional Handover — <domain>`).
-- **Rich-Text Parsing:** Converts `#` titles (`16.5pt` `#101F46`), `##` (`13pt` `#B45309`), `###` (`10.5pt` `#101F46`), metadata callouts, `Consolas` ASCII code boxes, sky-blue URLs, bold lead-ins, and `| --- |` Markdown tables into Navy-header (`#1A2B5F`) Word tables with green (`#15803D`) status badges.
-- **Clean Signatories Block:** Rebuilds the final two-party acceptance table at the paragraph level so split XML runs never leave stale template addresses behind.
+### What `build_report.py` Enforces Automatically (Company Letterhead & Design System)
+- **Official Company Letterhead & Cover Page (`templates/nexaform_template.docx`, Section 0):** Preserves the Nexaform Technologies Pvt. Ltd. top-right logo, top-left & bottom-right cyan/gray wave corner graphics, Chairman (`Shristi Acharya`) signature block, and contact icon stack (`9868731607`, `www.nexa-form.com`, `info@nexa-form.com`, `Gatthaghar-03, Bhaktapur`), while updating only the project title and client block in-place.
+- **Running Letterhead Header & Footer (Section 1):** Updates the running header (`Nexaform Technologies | Project Deliverable Report — <Client>`) and confidentiality footer (`Confidential & Institutional Handover — <domain>`).
+- **Exact Brand Color & Typography System:**
+  - **Module Titles:** Deep Navy (`#101F46`), `16.5pt` Bold Uppercase (`Calibri`)
+  - **Section Headings (`H2`):** Amber/Gold (`#B45309`), `13pt` Bold
+  - **Subsection Headings (`H3`):** Deep Navy (`#101F46`), `10.5pt` Bold
+  - **Body & Inline Formatting:** Slate (`#1E293B`) `10pt` prose (`1.24` line height), `Consolas` crimson (`#9F2D18`) inline code, and sky-blue (`#0284C7`) underlined URLs
+  - **Metadata Callout Boxes:** Shaded `#F1F5F9` background with a `3pt` `#1A2B5F` left accent border
+  - **ASCII Architecture & HUD Boxes:** Shaded `#F8FAFC` bordered blocks in `Consolas 7.5pt`
+  - **Styled Data Tables:** Navy (`#1A2B5F`) repeating header row, `#F8FAFC` alternating zebra rows, `#CBD5E1` borders, and green (`#15803D`) bold status badges (`Complete & Live`, `COMPLIANT`, `PASS`)
+- **Clean Signatories Block:** Rebuilds the final two-party acceptance table at the paragraph level (preserving Nexaform's Chairman signature on the left and populating the exact Client legal name, signatory title, and headquarters address on the right).
 
 ---
 
