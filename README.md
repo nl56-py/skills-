@@ -22,3 +22,18 @@ python scripts/build_report.py \
   --client-address "<City, Province, Country>" \
   --domain "www.example.com"
 ```
+
+### `daily-it-brief`
+End-to-end multi-agent workflow and Python DOCX generator to search Nepal and global IT, Cybersecurity, AI, and Strategic Technology sources and compile a formatted Nepali Daily IT Brief (`IT_Brief_YYYY_MM_DD.docx` in Bikram Sambat).
+
+- `daily-it-brief/SKILL.md` — 5-step workflow (BS date resolution, 4 parallel research subagents, 8-section Nepali synthesis, DOCX compilation, and verification)
+- `daily-it-brief/scripts/generate_brief.py` — Parameterized Python `python-docx` brief compiler
+- `daily-it-brief/templates/brief_template.docx` — Reference A4 Nepali brief template with embedded Kokila typography and heading styles
+
+#### Quick Usage
+```bash
+python daily-it-brief/scripts/generate_brief.py \
+  --input "brief_data.json" \
+  --template "daily-it-brief/templates/brief_template.docx" \
+  --out "IT_Brief_2083_08_28.docx"
+```
