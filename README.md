@@ -37,3 +37,9 @@ python daily-it-brief/scripts/generate_brief.py \
   --template "daily-it-brief/templates/brief_template.docx" \
   --out "IT_Brief_2083_08_28.docx"
 ```
+
+### `loksewa-gk-current-affairs`
+Lok Sewa Aayog (Public Service Commission, Nepal) Section Officer (शाखा अधिकृत) Paper I (GK) — Syllabus **1.8 Major Events and Current Affairs of National and International Importance**.
+
+- `loksewa-gk-current-affairs/SKILL.md` — Master-prompt-driven study & MCQ generation workflow (Master Index first, strict date/source verification, 11-part module format, 25–30 tiered MCQs with separate Answer Keys, 100+ One-Liners, and 7 Final Revision Tools)
+- `loksewa-gk-current-affairs/prompts/MASTER_PROMPT.md` — Full Nepali Master Prompt example covering all 13 syllabus areas, national/international current affairs, awards, sports, books/arts, noted personalities, indices, and topper strategy
